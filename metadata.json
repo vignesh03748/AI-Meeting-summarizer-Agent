@@ -1,0 +1,6 @@
+{
+  "name": "AI Meeting Summarizer Agent",
+  "description": "A full-stack AI-powered Meeting Summarizer Agent that records or uploads meetings, transcribes audio, extracts action items, creates summaries, and exports meeting minutes to PDF.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
